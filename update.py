@@ -57,12 +57,12 @@ def draw(days, period, hidden=False):
 def draw_all():
     years = range(TODAY.year, FIRST_YEAR - 1, -1)
     return "\n".join([
-        draw(fetch_days(), "the last year"),
-        *(draw(fetch_days(year), year, hidden=True) for year in years),
         '<p class="years">',
         '<button aria-pressed="true">last 12 months</button>',
         *(f'<button aria-pressed="false">{year}</button>' for year in years),
         "</p>",
+        draw(fetch_days(), "the last year"),
+        *(draw(fetch_days(year), year, hidden=True) for year in years),
     ])
 
 

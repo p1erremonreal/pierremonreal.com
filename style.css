@@ -19,7 +19,8 @@ li, dd, a, button { color: #555; }
 a:hover, button:hover, [aria-current], [aria-pressed="true"] { color: #000; }
 [aria-current], [aria-pressed="true"] { text-decoration: none; }
 h2 { margin: 24px 0 8px; }
-svg { display: block; width: 100%; margin: 24px 0 8px; }
+.years { margin: 24px 0 8px; }
+svg { display: block; width: 100%; margin-bottom: 8px; }
 rect { width: 10px; height: 10px; stroke: transparent; stroke-width: 3px; pointer-events: all; }
 rect:hover { stroke: #000; stroke-width: 1px; }
 .l0 { fill: #eee; }
