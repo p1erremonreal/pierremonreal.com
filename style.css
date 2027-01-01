@@ -2,7 +2,8 @@
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { padding: 24px; background: #fff; color: #000; font: 14px/1.6 system-ui, sans-serif; }
 @media (min-width: 768px) { body { padding-inline: min(100% / 3, (100% - 320px) / 2); } }
-nav { display: flex; flex-wrap: wrap; gap: 0 16px; margin-bottom: 24px; }
+nav, .years { display: flex; flex-wrap: wrap; gap: 0 16px; }
+nav { margin-bottom: 24px; }
 h1 + p { margin: 1.6em 0 16px; }
 ul { list-style: none; }
 .site + ul { margin-top: 16px; }
@@ -12,10 +13,11 @@ dd + dt, dd + dt + dd { margin-top: 8px; }
 img { object-fit: contain; margin: 0 4px; vertical-align: -2px; }
 h1 { display: flex; align-items: center; }
 .profile { margin: 0 8px 0 0; border-radius: 50%; object-fit: cover; }
-li, dd, a { color: #555; }
+button { border: 0; background: none; text-decoration: underline; cursor: pointer; }
+li, dd, a, button { color: #555; }
 .light, .light a { color: #999; }
-a:hover, a[aria-current] { color: #000; }
-a[aria-current] { text-decoration: none; }
+a:hover, button:hover, [aria-current], [aria-pressed="true"] { color: #000; }
+[aria-current], [aria-pressed="true"] { text-decoration: none; }
 h2 { margin: 24px 0 8px; }
 svg { display: block; width: 100%; margin: 24px 0 8px; }
 rect { width: 10px; height: 10px; stroke: transparent; stroke-width: 3px; pointer-events: all; }
